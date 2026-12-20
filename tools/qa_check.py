@@ -34,7 +34,8 @@ SEITEN = ["index.html", "baugschaeden-baumaengel/index.html",
           "versicherungsgutachten/index.html", "beweissicherung/index.html",
           "kurzgutachten/index.html", "bauabnahme-uebergabeprotokoll/index.html",
           "hauskauf-modernisierung/index.html", "impressum/index.html",
-          "datenschutz/index.html"]
+          "datenschutz/index.html",
+          "ueber-mich/index.html"]
 
 fehler = []
 
@@ -107,4 +108,4 @@ if fehler:
     for f in fehler:
         print("  -", f)
     sys.exit(1)
-print("QA: 10 Seiten geprüft, alles grün.")
+print(f"QA: {len(SEITEN)} Seiten geprüft, alles grün.")
