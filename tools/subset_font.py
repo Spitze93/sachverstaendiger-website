@@ -8,10 +8,8 @@ Zeichensatz: alle auf der Website vorkommenden Zeichen plus Reserve.
 Aufruf (aus dem Repo-Wurzelverzeichnis):
     python3 tools/subset_font.py
 
-Erzeugt fonts/*.woff und gibt die Base64-Blöcke für style.css aus
-(siehe tools/embed_fonts.txt im Build-Verzeichnis).
+Erzeugt fonts/*.woff (Base64-Einbettung in style.css siehe Build).
 """
-import base64
 import os
 import sys
 
@@ -24,16 +22,15 @@ except ImportError:
 BUNDLED = "/home/user/skills/presentation-builder/runtime/library/.bundled"
 
 FONTS = {
-    "archivo-bold": ("Archivo-Bold-951a0eba.ttf", "Archivo", 700),
-    "lato-regular": ("Lato-Regular-7ae714b6.ttf", "Lato", 400),
-    "lato-bold": ("Lato-Bold-14f7de6b.ttf", "Lato", 700),
+    "gelasio-regular": ("Gelasio-Regular-48c797fb.ttf", "Gelasio", 400),
+    "gelasio-bold": ("Gelasio-Bold-e0ef3add.ttf", "Gelasio", 700),
 }
 
 # Zeichensatz: sichtbares ASCII, Deutsch, Typografie
 CHARSET = set(chr(c) for c in range(0x20, 0x7F))
 CHARSET |= set("äöüÄÖÜß€§©°²³¼½×‰µ")
-CHARSET |= set("„“”‚‘’«»‹›–—·…†‡№")
-#Alle Zeichen aus den HTML-Dateien dazu (sicherheitshalber)
+CHARSET |= set("„“”‚‘’«»‹›–—·…†‡")
+# Alle Zeichen aus den HTML-Dateien dazu (sicherheitshalber)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for dirpath, _dirs, fnames in os.walk(ROOT):
     if "fonts" in dirpath or "tools" in dirpath:
@@ -67,5 +64,4 @@ if __name__ == "__main__":
     for name, (datei, familie, gewicht) in FONTS.items():
         ziel = subsetze(name, datei)
         groesse = os.path.getsize(ziel)
-        b64 = base64.b64encode(open(ziel, "rb").read()).decode()
-        print(f"{name}: {groesse} Bytes WOFF, {len(b64)} Zeichen Base64")
+        print(f"{name}: {groesse} Bytes WOFF")
