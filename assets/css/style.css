@@ -1,6 +1,6 @@
 /* ============================================================
    Sachverständigenbüro Tom Spitzenberg
-   Design-System: Anthrazit #1F2A37, Tiefblau #1E4066, Weiß/#F5
+   Design-System: Anthrazit #1F2A37, Petrol #0F4C5C, Weiß/Silber #F2F6F7
    Typografie: Gelasio (Georgia-Verwandte), lokal eingebettet
    ============================================================ */
 
@@ -20,13 +20,14 @@
 }
 
 :root {
-  --ink: #1F2A37;          /* Anthrazit: Text, Footer, dunkle Bänder   */
-  --blue: #1E4066;         /* Tiefblau: Akzente, Links, Buttons         */
-  --blue-dark: #152E4B;    /* Tiefblau, Hover/Footnote                  */
-  --blue-pale: #A2BBD9;    /* Tiefblau-Tint auf dunklem Grund           */
-  --paper: #FFFFFF;        /* Fläche Weiß                               */
-  --shade: #F5F5F4;        /* Fläche F5-Weiß                            */
-  --line: #E2E5EA;         /* Haarlinien (Anthrazit-Tint)               */
+  --ink: #1F2A37;          /* Anthrazit: Fließtext                       */
+  --chrome: #0F4C5C;       /* Petrol: dunkle Bänder, Fuß, Titelleiste   */
+  --blue: #0F4C5C;         /* Petrol: Akzente, Links, Buttons            */
+  --blue-dark: #0B3B48;    /* Petrol, Hover/Footnote                     */
+  --blue-pale: #A9C6CE;    /* Petrol-Tint auf dunklem Grund              */
+  --paper: #FFFFFF;        /* Fläche Weiß                                */
+  --shade: #F2F6F7;        /* Silber-Petrol-Tint (Fallbeispiel)          */
+  --line: #D9E2E5;         /* Haarlinien (Petrol-Tint)                   */
   --muted: rgba(31, 42, 55, 0.72);
 }
 
@@ -92,7 +93,7 @@ strong { font-weight: 700; }
 main section { padding-block: clamp(2.4rem, 6vw, 4.2rem); }
 
 .band {
-  background: var(--ink);
+  background: var(--chrome);
   color: #E8EBF0;
 }
 .band a { color: var(--blue-pale); }
@@ -403,7 +404,7 @@ form.contact button:hover { background: var(--blue-dark); }
 /* ---------- Fußzeile ---------- */
 
 footer.site {
-  background: var(--ink);
+  background: var(--chrome);
   color: #C4CBD6;
   padding-block: clamp(2.2rem, 5vw, 3.5rem);
   margin-top: 0;
