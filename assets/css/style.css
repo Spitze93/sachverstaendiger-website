@@ -1,6 +1,6 @@
 /* ============================================================
    Sachverständigenbüro Tom Spitzenberg
-   Design-System: Anthrazit #1F2A37, Stahlblau #2F5C8F, Weiß/#F5
+   Design-System: Anthrazit #1F2A37, Tiefblau #1E4066, Weiß/#F5
    Typografie: Gelasio (Georgia-Verwandte), lokal eingebettet
    ============================================================ */
 
@@ -21,9 +21,9 @@
 
 :root {
   --ink: #1F2A37;          /* Anthrazit: Text, Footer, dunkle Bänder   */
-  --blue: #2F5C8F;         /* Stahlblau: Akzente, Links, Buttons        */
-  --blue-dark: #24496F;    /* Stahlblau, Hover/Footnote                 */
-  --blue-pale: #A9C4E4;    /* Stahlblau-Tint auf dunklem Grund          */
+  --blue: #1E4066;         /* Tiefblau: Akzente, Links, Buttons         */
+  --blue-dark: #152E4B;    /* Tiefblau, Hover/Footnote                  */
+  --blue-pale: #A2BBD9;    /* Tiefblau-Tint auf dunklem Grund           */
   --paper: #FFFFFF;        /* Fläche Weiß                               */
   --shade: #F5F5F4;        /* Fläche F5-Weiß                            */
   --line: #E2E5EA;         /* Haarlinien (Anthrazit-Tint)               */
@@ -486,6 +486,9 @@ address { font-style: normal; }
 }
 .credential dt { font-weight: 700; }
 .credential dd { margin: 0; }
+.band .credential { border-top-color: rgba(255, 255, 255, 0.16); }
+.band .credential dt { color: #FFFFFF; }
+.band .credential dd { color: #C4CBD6; }
 @media (max-width: 640px) { .credential { grid-template-columns: 1fr; gap: 0; } }
 
 hr.sep { border: 0; border-top: 1px solid var(--line); margin: 0; }
