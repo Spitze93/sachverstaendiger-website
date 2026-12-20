@@ -88,7 +88,7 @@ def pruefe(seite):
         if re.match(r"https?://|//", attr):
             fehler.append(f"{seite}: externe Ressource {attr}")
             continue
-        ziel = re.sub(r"#.*$", "", attr)
+        ziel = re.sub(r"[?#].*$", "", attr)
         if not ziel:
             continue
         absolut = ziel if os.path.isabs(ziel) else os.path.normpath(os.path.join(verzeichnis, ziel))
