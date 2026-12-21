@@ -35,8 +35,7 @@ SEITEN = ["index.html", "baugschaeden-baumaengel/index.html",
           "kurzgutachten/index.html", "bauabnahme-uebergabeprotokoll/index.html",
           "hauskauf-modernisierung/index.html", "impressum/index.html",
           "datenschutz/index.html",
-          "ueber-mich/index.html",
-          "nachtraege/index.html"]
+          "ueber-mich/index.html"]
 
 fehler = []
 
