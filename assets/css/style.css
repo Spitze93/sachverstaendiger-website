@@ -188,17 +188,19 @@ header.site { border-bottom: 1px solid var(--line); }
 }
 .brand-line1 {
   display: block;
-  font-size: 0.72rem;
-  font-weight: 400;
-  letter-spacing: 0.22em;
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--ink);
 }
 .brand-line2 {
   display: block;
-  font-size: 1.18rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-size: 0.66rem;
+  font-weight: 400;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #5B6670;
 }
 
 .phone-top {
