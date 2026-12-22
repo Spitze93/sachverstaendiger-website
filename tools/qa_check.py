@@ -34,6 +34,7 @@ SEITEN = ["index.html", "baugschaeden-baumaengel/index.html",
           "versicherungsgutachten/index.html", "beweissicherung/index.html",
           "kurzgutachten/index.html", "bauabnahme-uebergabeprotokoll/index.html",
           "hauskauf-modernisierung/index.html", "impressum/index.html",
+          "betonschaeden-betoninstandsetzung/index.html",
           "datenschutz/index.html",
           "ueber-mich/index.html"]
 
