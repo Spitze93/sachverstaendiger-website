@@ -150,7 +150,7 @@ main section { padding-block: clamp(2.4rem, 6vw, 4.2rem); }
 .portrait img {
   display: block;
   width: 100%;
-  max-width: 22rem;
+  max-width: 13.2rem;
   height: auto;
   border-radius: 2px;
 }
